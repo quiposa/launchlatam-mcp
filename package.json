@@ -1,6 +1,6 @@
 {
   "name": "launchlatam-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for passive security & launch-readiness audits of AI-built web apps (Lovable, Bolt, Cursor, v0 + Supabase + Mercado Pago/Pix/Stripe) and public GitHub repositories.",
   "type": "module",
   "bin": {
