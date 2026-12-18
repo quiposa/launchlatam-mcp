@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.quiposa/launchlatam-mcp",
+  "title": "LaunchLatam AI App Security & Launch Auditor",
+  "description": "Passive security & launch-readiness auditor for AI-built apps & GitHub repos.",
+  "version": "0.1.1",
+  "websiteUrl": "https://launchlatam.pages.dev/",
+  "repository": {
+    "url": "https://github.com/quiposa/launchlatam-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "launchlatam-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
