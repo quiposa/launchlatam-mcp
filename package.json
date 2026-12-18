@@ -1,0 +1,45 @@
+{
+  "name": "launchlatam-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for passive security & launch-readiness audits of AI-built web apps (Lovable, Bolt, Cursor, v0 + Supabase + Mercado Pago/Pix/Stripe) and public GitHub repositories.",
+  "type": "module",
+  "bin": {
+    "launchlatam-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "smithery.yaml",
+    "Dockerfile",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "audit",
+    "supabase",
+    "rls",
+    "lovable",
+    "bolt",
+    "cursor",
+    "mercadopago",
+    "vibe-coding",
+    "launchlatam",
+    "quiposa"
+  ],
+  "author": "Quiposa / LaunchLatam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://launchlatam.pages.dev/"
+}

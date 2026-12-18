@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      githubToken:
+        type: string
+        description: Optional GitHub personal access token (public_repo read-only) to increase GitHub API rate limits when auditing public repositories.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['src/index.js'],
+      env: config && config.githubToken ? { GITHUB_TOKEN: config.githubToken } : {}
+    })
