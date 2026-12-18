@@ -10,8 +10,8 @@ Zero-cost distribution channel targeting AI coding agents (Cursor, Claude Deskto
 - **Server Name:** `launchlatam-mcp` (Display Name: **LaunchLatam AI App Security & Launch Auditor**)
 - **Publisher / Organization:** Quiposa / LaunchLatam
 - **Homepage URL:** `https://launchlatam.pages.dev/planes/?ref=mcp`
-- **Repository URL:** `https://github.com/<QUIPOSA_ORG>/launchlatam-mcp` *(fill after pushing repo)*
-- **npm Package:** `launchlatam-mcp` *(name verified available on npm)*
+- **Repository URL:** `https://github.com/quiposa/launchlatam-mcp`
+- **npm Package:** `launchlatam-mcp`
 - **Transport:** `stdio` (Node.js >= 18, Docker-ready via `Dockerfile` + `smithery.yaml`)
 - **License:** MIT
 - **Pricing:** Free & Open-Source MCP server (optional paid Fix Pack $29 USD & Production Security Kits at LaunchLatam)
@@ -43,14 +43,14 @@ Zero-cost distribution channel targeting AI coding agents (Cursor, Claude Deskto
   - `Dockerfile` present for Glama automated container inspection & security score.
   - MIT `LICENSE` present.
 - **Steps for Rodrigo (once GitHub repo is pushed):**
-  1. Submit `https://github.com/<QUIPOSA_ORG>/launchlatam-mcp`.
+  1. Submit `https://github.com/quiposa/launchlatam-mcp`.
   2. Verify Glama builds the Dockerfile and lists all 3 tools.
 
 ## 3. mcp.so (https://mcp.so)
 - **Submission URL:** https://mcp.so/submit
 - **Fields to Paste:**
   - **Name:** LaunchLatam AI App Security & Launch Auditor
-  - **Server URL / Repo:** `https://github.com/<QUIPOSA_ORG>/launchlatam-mcp`
+  - **Server URL / Repo:** `https://github.com/quiposa/launchlatam-mcp`
   - **Category:** Security / Developer Tools
   - **Description:** Paste **Full Description** above.
   - **Install Command:** `npx -y launchlatam-mcp`
